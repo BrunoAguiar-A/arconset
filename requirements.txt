@@ -29,3 +29,5 @@ python-json-logger==2.0.7
 # Validação e Sanitização
 bleach==6.1.0
 validators==0.22.0
+reportlab==4.0.4
+Pillow==10.0.0

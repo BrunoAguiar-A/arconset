@@ -253,6 +253,7 @@ async def get_obras_stats(
 @router.get("/{obra_id}", response_model=ObraResponse)
 @limiter.limit("60/minute")
 async def get_obra(
+    request: Request,
     obra_id: int,
     db: Session = Depends(get_db),
     current_user: dict = Depends(get_current_user)
